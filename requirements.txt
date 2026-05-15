@@ -1,0 +1,9 @@
+beautifulsoup4>=4.12
+lxml>=5.0
+ib_async>=1.0.3
+streamlit>=1.40
+pandas>=2.2
+pydantic>=2.0
+pydantic-settings>=2.0
+python-dotenv>=1.0
+pywin32>=308 ; platform_system=="Windows"
